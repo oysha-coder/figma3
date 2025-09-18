@@ -1,0 +1,265 @@
+/* roboto */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+/* Monsterrat */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+.container {
+    width: 100%;
+    max-width: 1440px;
+    height: 1024px;
+    margin: auto;
+}
+
+body {
+    background-color: #000;
+}
+
+header {
+    width: 1440px;
+    height: 1024px;
+    position: relative;
+}
+
+.image_2 {
+    width: 285px;
+    height: 135px;
+    position: absolute;
+    bottom: 890px;
+    left: 91px;
+}
+
+.header_h {
+    width: 800px;
+    height: 326px;
+    color: #fff;
+    position: absolute;
+    top: 200px;
+    left: 91px;
+}
+
+.header_hh {
+    font-family: "Roboto", sans-serif;
+    font-weight: 200;
+    font-size: 96px;
+}
+
+.header_p {
+    width: 500px;
+    height: 57px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 300;
+    font-size: 16px;
+}
+
+.btn {
+    width: 269px;
+    height: 61px;
+    background: linear-gradient(to left, yellow, orange);
+    position: absolute;
+    bottom: 374px;
+    left: 91px;
+    border: none;
+    border-radius: 33px;
+    color: #fff;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+main {
+    width: 1440px;
+    height: 871px;
+    position: relative;
+}
+
+.main_text {
+    width: 586px;
+    height: 451px;
+    position: absolute;
+    bottom: 201px;
+    left: 133px;
+    color: #fff;
+}
+
+.main_text_h {
+    width: 707px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 300;
+    font-size: 72px;
+    margin-bottom: 34px;
+    color: rgba(243, 215, 179, 1);
+
+}
+
+.main_text_p {
+    font-family: "Roboto", sans-serif;
+    font-weight: 200px;
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+.main_p {
+    font-family: "Roboto", sans-serif;
+    font-weight: 200px;
+    font-size: 36px;
+}
+
+.first_section {
+    width: 1440px;
+    height: 500px;
+}
+
+.first_section_text_h {
+    width: 907px;
+    height: 84px;
+    color: #fff;
+}
+
+.section_h {
+    font-family: "Roboto", sans-serif;
+    font-weight: 300;
+    font-size: 72px;
+    color: rgba(243, 215, 179, 1);
+    position: absolute;
+    left: 133px;
+}
+
+.second_img_and_text {
+    display: flex;
+    justify-content: space-between;
+}
+
+.second_text {
+    width: 506px;
+    height: 338px;
+    margin-top: 180px;
+    padding: 10px 100px;
+}
+
+.second_text_h {
+    width: 560px;
+    height: 48px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 300;
+    font-size: 36px;
+    color: rgba(243, 215, 179, 1);
+    margin-bottom: 20px;
+}
+
+.second_text_p {
+    width: 560px;
+    height: 183px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 300;
+    font-size: 35px;
+    color: rgba(243, 215, 179, 1);
+}
+
+.section_two {
+    display: flex;
+    justify-content: space-between;
+}
+
+.section_h1_p {
+    width: 560px;
+    height: 338px;
+    color: #fff;
+    margin-top: 130px;
+}
+
+.section_h1 {
+    font-family: "Roboto", sans-serif;
+    font-weight: 300;
+    font-size: 36px;
+    color: rgba(255, 255, 255, 1);
+    margin-bottom: 20px;
+}
+
+.section_p {
+    font-family: "Roboto", sans-serif;
+    font-weight: 200;
+    font-size: 35px;
+    color: rgba(243, 215, 179, 1);
+}
+
+.section_third {
+    display: flex;
+    justify-content: space-between;
+}
+
+.third_section_text {
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0px 150px;
+}
+
+.third_section_h {
+    font-family: "Roboto", sans-serif;
+    font-weight: 300;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.third_section_p {
+    font-family: "Roboto", sans-serif;
+    font-weight: 200;
+    font-size: 35px;
+}
+
+.fourth_section {
+    display: flex;
+    justify-content: space-between;
+}
+
+.fourth_section_text {
+    width: 560px;
+    height: 338px;
+    color: #fff;
+    margin-right: 190px;
+    margin-top: 190px;
+}
+
+.fourth_section_h {
+    font-family: "Roboto", sans-serif;
+    font-weight: 300;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.fourth_section_p {
+    font-family: "Roboto", sans-serif;
+    font-weight: 200;
+    font-size: 35px;
+}
+
+.footer_h1 {
+    color: #fff;
+    position: absolute;
+    top: 4390px;
+    left: 190px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    font-size: 50px;
+}
+
+.footer_h2 {
+    color: #fff;
+    position: absolute;
+    top: 4590px;
+    left: 190px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    font-size: 50px;
+
+}
